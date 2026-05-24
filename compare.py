@@ -29,6 +29,8 @@ from utils.inference import measure_inference_time
 
 
 
+import utils.transport
+import utils.session
 def run_silently(func, *args, **kwargs):
     with open(os.devnull, 'w') as devnull:
         with redirect_stdout(devnull):
